@@ -870,6 +870,7 @@ toc_backup.json
 
 它将耗时的 AI 扫描阶段与最终 PDF 注入阶段彻底解耦，使整个处理流程具备较强的容错能力。
 写在最后：
+```text
 推荐的项目结构：
 PDF_Auto_Bookmark/
 ├── inputs/                 # 存放原始输入文件 (替代原 data_raw)
@@ -892,5 +893,6 @@ PDF_Auto_Bookmark/
 ├── requirements.txt        # 环境依赖清单，方便在新电脑上一键复刻环境
 ├── .gitignore              # Git 忽略配置，防止把 1GB 的 PDF 和大模型传到云端
 └── README.md               # 项目完整使用说明与开发者文档
+```
 
 我在仓库里的一些空文件夹里面加入了一些.gitkeep文件，是为了能够比较完整的保持项目结构，为了这些文件夹能够被上传，不需要考虑其存在会对项目有什么影响。
